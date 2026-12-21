@@ -3,3 +3,4 @@
 - 2026-12-21 — D3 confirmada (hermandad de poder, calle y clase). Recibido logo oficial del Halo Clan; guardado como referencia en `06-activos/logos/halo-clan/`. Propuestas P8–P10 por conflicto oro/rojo.
 - 2026-12-21 — Aprobadas P8–P10 (excepción de bronce a D2, roles escudo/anillo rojo, lema oficial).
 - 2026-12-21 — Aprobadas P1–P7. Fase 2 (brand guidelines) oficial.
+- 2026-12-21 — Fase 3 propuesta: tokens de bordes/sombras/movimiento, `components.css`, `showcase.html` y `componentes.md` (P11–P16, pendientes de aprobación).

@@ -1,0 +1,120 @@
+/* Componentes — Fase 3 (PROPUESTO P11–P16). Requiere 03-tokens/tokens.css.
+   Uso: envolver en un contenedor con data-brand="clan|tech|dios|brasa". */
+.bo, .bo *, .bo *::before, .bo *::after{box-sizing:border-box}
+.bo{color:var(--ink);font-family:var(--font-inter)}
+
+/* ---------- Botones (P12) ---------- */
+.bo-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:var(--space-1);
+  min-height:44px;padding:0 var(--space-3);border:var(--border-1) solid transparent;border-radius:var(--radius);
+  font:var(--btn-weight) var(--btn-size)/1 var(--btn-font);text-transform:var(--btn-case);letter-spacing:var(--btn-track);
+  text-decoration:none;cursor:pointer;background:none;color:var(--ink);
+  transition:transform var(--t-2) var(--ease),box-shadow var(--t-2) var(--ease),background var(--t-2) var(--ease),border-color var(--t-2) var(--ease),color var(--t-2) var(--ease);
+}
+.bo-btn--primary{background:var(--fill);color:var(--on-signal)}
+.bo-btn--primary:hover,.bo-btn--primary.is-hover{transform:translateY(-2px);box-shadow:var(--glow)}
+.bo-btn--secondary{color:var(--signal-text);border-color:var(--line-hi)}
+.bo-btn--secondary:hover,.bo-btn--secondary.is-hover{background:color-mix(in srgb,var(--signal) 12%,transparent);transform:translateY(-2px)}
+.bo-btn--ghost{padding:0 var(--space-2);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px}
+.bo-btn--ghost:hover,.bo-btn--ghost.is-hover{color:var(--signal-text);text-decoration-color:currentColor}
+.bo-btn:active{transform:none;box-shadow:none}
+.bo-btn:focus-visible,.bo-btn.is-focus{outline:2px solid var(--signal-text);outline-offset:3px}
+.bo-btn[disabled]{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* ---------- Tarjetas y KPI (P13) ---------- */
+.bo-card{
+  position:relative;display:flex;flex-direction:column;gap:var(--space-2);
+  background:var(--surface);border:var(--border-1) solid var(--line);border-radius:var(--radius);
+  padding:var(--space-4);box-shadow:var(--shadow);
+  transition:border-color var(--t-3) var(--ease),transform var(--t-3) var(--ease);
+}
+.bo-card:hover{border-color:var(--line-hi)}
+.bo-kicker{margin:0;font:600 var(--fs-label)/1.2 var(--font-inter);letter-spacing:.24em;text-transform:uppercase;color:var(--signal-text)}
+.bo-kicker--mute{color:var(--mute)}
+.bo-title{margin:0;font-family:var(--font-display);font-weight:700;font-size:var(--fs-lead);line-height:1.15;text-transform:var(--title-case);letter-spacing:var(--title-track)}
+.bo-text{margin:0;color:var(--mute);font-size:var(--fs-body);line-height:1.65;max-width:68ch}
+.bo-card__foot{display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;margin-top:var(--space-1)}
+.bo-num{font-family:var(--num-font);font-variant-numeric:tabular-nums}
+.bo-kpi__value{margin:0;font:700 var(--fs-h3)/1 var(--num-font);font-variant-numeric:tabular-nums;color:var(--ink)}
+/* Decoración propia de cada identidad */
+[data-brand=clan] .bo-card{box-shadow:var(--shadow),inset 0 0 0 5px var(--surface),inset 0 0 0 6px var(--line)}
+[data-brand=clan] .bo-card::before{content:"";position:absolute;top:-1px;left:var(--space-4);width:var(--space-5);height:2px;background:var(--red)}
+.bo-roman{margin:0;font:700 var(--fs-h3)/1 var(--font-cinzel);color:var(--red-text)}
+[data-brand=tech] .bo-card::before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,var(--blue),transparent 55%)}
+[data-brand=dios] .bo-card::before,[data-brand=dios] .bo-card::after{content:"";position:absolute;width:13px;height:13px;border:1px solid var(--gold);pointer-events:none}
+[data-brand=dios] .bo-card::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+[data-brand=dios] .bo-card::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+[data-brand=brasa] .bo-card::after{content:"";position:absolute;left:var(--space-3);bottom:0;width:calc(var(--p,34%) - var(--space-3));max-width:calc(100% - 2 * var(--space-3));height:3px;border-radius:3px 3px 0 0;background:var(--orange)}
+
+/* ---------- Tablas (P14) ---------- */
+.bo-tablewrap{overflow-x:auto;background:var(--surface);border:var(--border-1) solid var(--line);border-radius:var(--radius)}
+.bo-table{width:100%;border-collapse:collapse;font-size:var(--fs-caption);line-height:1.4}
+.bo-table caption{text-align:left;padding:var(--space-2);color:var(--mute);font-size:var(--fs-caption)}
+.bo-table th{padding:var(--space-2);text-align:left;white-space:nowrap;font:600 var(--fs-label)/1 var(--font-inter);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);border-bottom:var(--border-1) solid var(--line-hi)}
+.bo-table td{padding:var(--space-2);border-bottom:var(--border-1) solid var(--line);color:var(--ink)}
+.bo-table tbody tr:last-child td{border-bottom:0}
+.bo-table tbody tr{transition:background var(--t-2) var(--ease)}
+.bo-table tbody tr:hover{background:color-mix(in srgb,var(--signal) 8%,transparent)}
+.bo-table .num{text-align:right;font-family:var(--num-font);font-variant-numeric:tabular-nums}
+
+/* ---------- Gráficos (P15) ---------- */
+.bo-chart{display:block;width:100%;max-width:380px;height:auto}
+.bo-chart text{fill:var(--mute);font:11.5px var(--font-inter)}
+.bo-chart .ch-grid{stroke:var(--line);stroke-width:1}
+.bo-chart .ch-axis{stroke:var(--line-hi);stroke-width:1}
+.bo-chart .ch-bar{fill:color-mix(in srgb,var(--signal) 38%,transparent)}
+.bo-chart .ch-line{fill:none;stroke:var(--signal);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.bo-chart .ch-ref{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:4 4}
+.bo-chart .ch-dot{fill:var(--bg);stroke:var(--signal);stroke-width:2.5}
+.bo-chart .ch-val{fill:var(--ink);font-weight:600}
+.bo-legend{display:flex;gap:var(--space-3);flex-wrap:wrap;margin:0;padding:0;list-style:none;font-size:var(--fs-caption);color:var(--mute)}
+.bo-legend li{display:flex;align-items:center;gap:var(--space-1)}
+.bo-legend i{display:block;width:21px;height:0;border-top:2.5px solid var(--signal)}
+.bo-legend i.ref{border-top:1.5px dashed var(--mute)}
+
+/* ---------- Formularios (P16) ---------- */
+.bo-field{display:flex;flex-direction:column;gap:var(--space-1)}
+.bo-field label{font:600 var(--fs-label)/1.2 var(--font-inter);letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.bo-input{
+  min-height:44px;padding:0 var(--space-2);width:100%;background:var(--bg);color:var(--ink);
+  border:var(--border-1) solid var(--line);border-radius:var(--radius);font:400 var(--fs-body)/1.2 var(--font-inter);
+  transition:border-color var(--t-2) var(--ease),box-shadow var(--t-2) var(--ease);
+}
+.bo-input::placeholder{color:var(--mute)}
+.bo-input:hover{border-color:var(--line-hi)}
+.bo-input:focus-visible,.bo-input.is-focus{outline:2px solid var(--signal-text);outline-offset:2px;border-color:var(--signal)}
+.bo-input[aria-invalid=true]{border-color:var(--crit)}
+.bo-hint{margin:0;font-size:var(--fs-caption);color:var(--mute)}
+.bo-hint--error{color:var(--crit)}
+
+/* ---------- Pestañas, insignias, progreso, divisor (P16) ---------- */
+.bo-tabs{display:flex;gap:var(--space-2);border-bottom:var(--border-1) solid var(--line)}
+.bo-tab{position:relative;min-height:44px;padding:0 var(--space-1);background:none;border:0;cursor:pointer;color:var(--mute);
+  font:600 var(--fs-caption)/1 var(--btn-font);text-transform:var(--btn-case);letter-spacing:var(--btn-track);transition:color var(--t-2) var(--ease)}
+.bo-tab:hover,.bo-tab[aria-selected=true]{color:var(--ink)}
+.bo-tab[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:var(--border-2);background:var(--fill)}
+.bo-tab:focus-visible{outline:2px solid var(--signal-text);outline-offset:2px}
+
+.bo-badge{display:inline-flex;align-items:center;gap:var(--space-1);padding:5px var(--space-1);border:var(--border-1) solid currentColor;border-radius:var(--radius);
+  font:600 var(--fs-label)/1 var(--font-inter);letter-spacing:.12em;text-transform:uppercase;color:var(--signal-text);white-space:nowrap}
+.bo-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+/* En Di.Os la insignia de señal es marfil con punto de oro: así no se confunde con «Atención» (ámbar) */
+[data-brand=dios] .bo-badge:not(.bo-badge--ok):not(.bo-badge--warn):not(.bo-badge--crit){color:var(--ivory)}
+[data-brand=dios] .bo-badge:not(.bo-badge--ok):not(.bo-badge--warn):not(.bo-badge--crit)::before{background:var(--gold)}
+.bo-badge--ok{color:var(--ok)} .bo-badge--warn{color:var(--warn)} .bo-badge--crit{color:var(--crit)}
+
+.bo-progress{height:var(--space-1);background:color-mix(in srgb,var(--signal) 18%,transparent);border-radius:var(--radius);overflow:hidden}
+.bo-progress>i{display:block;height:100%;width:var(--p,34%);background:var(--fill);border-radius:inherit;animation:bo-fill var(--t-4) var(--ease)}
+@keyframes bo-fill{from{width:0}}
+
+.bo-rule{display:flex;align-items:center;gap:var(--space-2);margin:0}
+.bo-rule::before,.bo-rule::after{content:"";flex:1;height:var(--border-1);background:var(--line-hi)}
+.bo-rule i{display:block;flex:none;width:14px;height:14px}
+[data-brand=clan] .bo-rule i{border:2.5px solid var(--red);border-radius:50%}
+[data-brand=tech] .bo-rule i{width:8px;height:8px;background:var(--blue);border-radius:2px}
+[data-brand=dios] .bo-rule i{width:9px;height:9px;background:var(--gold-gradient);transform:rotate(45deg)}
+[data-brand=brasa] .bo-rule i{width:10px;height:10px;background:var(--orange);border-radius:50%}
+
+@media (prefers-reduced-motion:reduce){
+  .bo *,.bo *::before,.bo *::after{animation:none!important;transition:none!important}
+}

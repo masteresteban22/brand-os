@@ -1,4 +1,6 @@
-/* Master Brand & Design OS — tokens base. Fuente de verdad: core.json */
+/* Master Brand & Design OS — tokens. Fuente de verdad: core.json
+   Aprobado: colores, espaciado Fibonacci, tipografía, escala, radios, superficies (D1–D7, P1–P10).
+   Propuesto (Fase 3, P11): bordes, sombras, movimiento, márgenes, colores semánticos. */
 :root{
   --black-warm:#060504; --surface-warm:#100C07;
   --black-cool:#05070C; --surface-cool:#0A0E18;
@@ -15,10 +17,56 @@
 
   --fs-label:11px; --fs-caption:13px; --fs-body:16px; --fs-lead:21px; --fs-h3:34px; --fs-h2:55px; --fs-display:89px;
   --font-cinzel:"Cinzel",serif; --font-oswald:"Oswald",sans-serif; --font-inter:"Inter",system-ui,sans-serif; --font-mono:"JetBrains Mono",ui-monospace,monospace;
+
+  /* P11 — Fase 3 (propuesto) */
+  --ok:#4CAF7D; --warn:#E8B04A; --crit:#FF6B5E;           /* semánticos: se leen con texto/ícono, no solo con color */
+  --border-1:1px; --border-2:2px;
+  --margin-page-s:21px; --margin-page-m:34px; --margin-page-l:55px; --margin-page-xl:89px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --t-1:89ms; --t-2:144ms; --t-3:233ms; --t-4:377ms;       /* Fibonacci en ms */
+
+  /* Piel por defecto = MASTER (marca paraguas) */
+  --bg:var(--black-warm); --surface:var(--surface-warm);
+  --signal:var(--gold); --signal-text:var(--gold); --ink:var(--ivory); --mute:var(--mute-warm);
+  --font-display:var(--font-cinzel); --radius:3px;
+  --line:rgba(244,239,230,.14); --line-hi:rgba(244,239,230,.32);
+  --on-signal:#060504; --fill:var(--gold-gradient);
+  --glow:0 8px 34px -13px rgba(212,175,96,.5); --shadow:0 21px 34px -21px rgba(0,0,0,.85);
+  --btn-font:var(--font-cinzel); --btn-size:13px; --btn-weight:700; --btn-case:uppercase; --btn-track:.16em;
+  --title-case:uppercase; --title-track:.04em; --num-font:var(--font-cinzel);
 }
-/* Pieles por identidad: aplica data-brand="clan|tech|dios|brasa" en <body> */
-[data-brand=clan] {--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--red);   --signal-text:var(--red-text); --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-cinzel);--radius:2px}
-[data-brand=tech] {--bg:var(--black-cool);--surface:var(--surface-cool);--signal:var(--blue);  --signal-text:var(--blue-text);--ink:#fff;     --mute:var(--mute-cool);--font-display:var(--font-inter);--radius:8px}
-[data-brand=dios] {--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--gold);  --signal-text:var(--gold);    --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-cinzel);--radius:3px}
-[data-brand=brasa]{--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--orange);--signal-text:var(--orange);  --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-oswald);--radius:12px}
+
+/* Pieles por identidad: data-brand="clan|tech|dios|brasa" en <body> o en cualquier contenedor */
+[data-brand=clan]{
+  --bg:var(--black-warm); --surface:var(--surface-warm); --signal:var(--red); --signal-text:var(--red-text);
+  --ink:var(--ivory); --mute:var(--mute-warm); --font-display:var(--font-cinzel); --radius:2px;
+  --line:rgba(244,239,230,.14); --line-hi:rgba(227,18,11,.6); --on-signal:#fff; --fill:var(--red);
+  --glow:0 8px 34px -13px rgba(227,18,11,.7); --shadow:0 21px 34px -21px rgba(0,0,0,.85);
+  --btn-font:var(--font-cinzel); --btn-size:13px; --btn-weight:700; --btn-case:uppercase; --btn-track:.16em;
+  --title-case:uppercase; --title-track:.06em; --num-font:var(--font-cinzel);
+}
+[data-brand=tech]{
+  --bg:var(--black-cool); --surface:var(--surface-cool); --signal:var(--blue); --signal-text:var(--blue-text);
+  --ink:#fff; --mute:var(--mute-cool); --font-display:var(--font-inter); --radius:8px;
+  --line:rgba(255,255,255,.10); --line-hi:rgba(31,91,255,.6); --on-signal:#fff; --fill:var(--blue);
+  --glow:0 8px 34px -13px rgba(31,91,255,.7); --shadow:0 13px 34px -21px rgba(0,0,0,.9);
+  --btn-font:var(--font-inter); --btn-size:15px; --btn-weight:600; --btn-case:none; --btn-track:0;
+  --title-case:none; --title-track:-.01em; --num-font:var(--font-mono);
+}
+[data-brand=dios]{
+  --bg:var(--black-warm); --surface:var(--surface-warm); --signal:var(--gold); --signal-text:var(--gold);
+  --ink:var(--ivory); --mute:var(--mute-warm); --font-display:var(--font-cinzel); --radius:3px;
+  --line:rgba(212,175,96,.22); --line-hi:rgba(212,175,96,.55); --on-signal:#060504; --fill:var(--gold-gradient);
+  --glow:0 0 34px -13px rgba(212,175,96,.55); --shadow:0 21px 34px -21px rgba(0,0,0,.85);
+  --btn-font:var(--font-cinzel); --btn-size:13px; --btn-weight:700; --btn-case:uppercase; --btn-track:.16em;
+  --title-case:uppercase; --title-track:.06em; --num-font:var(--font-cinzel);
+}
+[data-brand=brasa]{
+  --bg:var(--black-warm); --surface:var(--surface-warm); --signal:var(--orange); --signal-text:var(--orange);
+  --ink:var(--ivory); --mute:var(--mute-warm); --font-display:var(--font-oswald); --radius:12px;
+  --line:rgba(243,236,230,.12); --line-hi:rgba(255,90,31,.6); --on-signal:#060504; --fill:var(--orange);
+  --glow:0 8px 34px -13px rgba(255,90,31,.6); --shadow:0 21px 34px -21px rgba(0,0,0,.85);
+  --btn-font:var(--font-oswald); --btn-size:16px; --btn-weight:600; --btn-case:uppercase; --btn-track:.08em;
+  --title-case:uppercase; --title-track:.03em; --num-font:var(--font-oswald);
+}
 body{background:var(--bg);color:var(--ink);font:var(--fs-body)/1.65 var(--font-inter)}
