@@ -1,0 +1,24 @@
+/* Master Brand & Design OS — tokens base. Fuente de verdad: core.json */
+:root{
+  --black-warm:#060504; --surface-warm:#100C07;
+  --black-cool:#05070C; --surface-cool:#0A0E18;
+  --ivory:#F4EFE6;
+  --red:#E3120B; --red-text:#FF6B5E;
+  --blue:#1F5BFF; --blue-text:#7F9CFF; --blue-deep:#0B2A7A;
+  --orange:#FF5A1F; --on-orange:#060504; --orange-on-light:#B83A0A;
+  --gold:#D4AF60; --gold-hi:#F8E7B4; --gold-lo:#9A7433;
+  --gold-gradient:linear-gradient(135deg,#F8E7B4 0%,#D4AF60 50%,#9A7433 100%);
+  --mute-cool:#9AA1AE; --mute-warm:#A39886;
+
+  --space-1:8px; --space-2:13px; --space-3:21px; --space-4:34px; --space-5:55px; --space-6:89px;
+  --phi:1.618;
+
+  --fs-label:11px; --fs-caption:13px; --fs-body:16px; --fs-lead:21px; --fs-h3:34px; --fs-h2:55px; --fs-display:89px;
+  --font-cinzel:"Cinzel",serif; --font-oswald:"Oswald",sans-serif; --font-inter:"Inter",system-ui,sans-serif; --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+/* Pieles por identidad: aplica data-brand="clan|tech|dios|brasa" en <body> */
+[data-brand=clan] {--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--red);   --signal-text:var(--red-text); --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-cinzel);--radius:2px}
+[data-brand=tech] {--bg:var(--black-cool);--surface:var(--surface-cool);--signal:var(--blue);  --signal-text:var(--blue-text);--ink:#fff;     --mute:var(--mute-cool);--font-display:var(--font-inter);--radius:8px}
+[data-brand=dios] {--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--gold);  --signal-text:var(--gold);    --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-cinzel);--radius:3px}
+[data-brand=brasa]{--bg:var(--black-warm);--surface:var(--surface-warm);--signal:var(--orange);--signal-text:var(--orange);  --ink:var(--ivory);--mute:var(--mute-warm);--font-display:var(--font-oswald);--radius:12px}
+body{background:var(--bg);color:var(--ink);font:var(--fs-body)/1.65 var(--font-inter)}

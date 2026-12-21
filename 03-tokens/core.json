@@ -1,0 +1,107 @@
+{
+  "$status": "D7 y D5 APROBADOS; escala tipográfica y radios PROPUESTOS (P2, P6)",
+  "color": {
+    "black-warm": {
+      "hex": "#060504",
+      "rgb": "6,5,4",
+      "cmyk": "ver impresión: negro rico"
+    },
+    "surface-warm": {
+      "hex": "#100C07",
+      "status": "PROPUESTO P7"
+    },
+    "black-cool": {
+      "hex": "#05070C",
+      "rgb": "5,7,12"
+    },
+    "surface-cool": {
+      "hex": "#0A0E18",
+      "status": "PROPUESTO P7"
+    },
+    "ivory": {
+      "hex": "#F4EFE6",
+      "rgb": "244,239,230",
+      "cmyk": "0,2,6,4"
+    },
+    "red": {
+      "hex": "#E3120B",
+      "rgb": "227,18,11",
+      "cmyk": "0,92,95,11",
+      "text-tint": "#FF6B5E"
+    },
+    "blue": {
+      "hex": "#1F5BFF",
+      "rgb": "31,91,255",
+      "cmyk": "88,64,0,0",
+      "text-tint": "#7F9CFF",
+      "deep": "#0B2A7A"
+    },
+    "orange": {
+      "hex": "#FF5A1F",
+      "rgb": "255,90,31",
+      "cmyk": "0,65,88,0",
+      "on": "#060504",
+      "text-on-light": "#B83A0A"
+    },
+    "gold": {
+      "hex": "#D4AF60",
+      "rgb": "212,175,96",
+      "cmyk": "0,17,55,17",
+      "gradient": [
+        "#F8E7B4",
+        "#D4AF60",
+        "#9A7433"
+      ]
+    },
+    "mute-cool": {
+      "hex": "#9AA1AE"
+    },
+    "mute-warm": {
+      "hex": "#A39886"
+    }
+  },
+  "space": {
+    "1": "8px",
+    "2": "13px",
+    "3": "21px",
+    "4": "34px",
+    "5": "55px",
+    "6": "89px",
+    "rule": "Fibonacci"
+  },
+  "type": {
+    "families": {
+      "cinzel": "Cinzel",
+      "oswald": "Oswald",
+      "inter": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "label": "11px",
+      "caption": "13px",
+      "body": "16px",
+      "lead": "21px",
+      "h3": "34px",
+      "h2": "55px",
+      "display": "89px"
+    },
+    "tracking": {
+      "display-caps": "0.06em",
+      "label-caps": "0.24em",
+      "wordmark": "0.18em"
+    }
+  },
+  "radius": {
+    "clan": "2px",
+    "dios": "3px",
+    "tech": "8px",
+    "brasa": "12px"
+  },
+  "line": {
+    "hairline": "1px",
+    "icon-stroke": "1.3 sobre viewBox 100 (≈1.5 a 24px)"
+  },
+  "ratio": {
+    "phi": 1.618
+  }
+}
