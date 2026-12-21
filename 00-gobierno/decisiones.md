@@ -13,16 +13,16 @@ Estados: **APROBADO** (oficial) · **PROPUESTO** (esperando aprobación) · **AB
 | D6 | Tipografía: Cinzel (Clan, Di.Os, Master), Oswald (Brasa), Inter (Tech); texto Inter; se retiran Cormorant Garamond y fuentes del sistema | APROBADO |
 | D7 | Colores canónicos (ver `03-tokens/core.json`) | APROBADO |
 
-## Propuestas de la Fase 2 (pendientes de tu aprobación)
+## Propuestas de la Fase 2 (aprobadas el 21 dic 2026)
 | ID | Propuesta | Estado |
 |---|---|---|
-| P1 | Sistema de logotipos: wordmark ESTEBAN PINEDA + anillo como dispositivo común en el color de señal de cada identidad | PROPUESTO |
-| P2 | Escala tipográfica y jerarquía (13/16/21/34/55/89 px) | PROPUESTO |
-| P3 | Iconografía por identidad (trazo, rejilla, color) | PROPUESTO |
-| P4 | Estilo fotográfico por identidad | PROPUESTO |
-| P5 | Tono de comunicación por identidad | PROPUESTO |
-| P6 | Radios de esquina: Clan 2 px, Di.Os 3 px, Tech 8 px, Brasa 12 px | PROPUESTO |
-| P7 | Fondos de superficie derivados (`#100C07` cálido, `#0A0E18` frío) y negro rico para impresión | PROPUESTO |
+| P1 | Sistema de logotipos: wordmark ESTEBAN PINEDA + anillo como dispositivo común en el color de señal de cada identidad. En CLAN manda el escudo oficial; el anillo rojo es su sello de interfaz (P9) | APROBADO (21 dic 2026) |
+| P2 | Escala tipográfica y jerarquía (13/16/21/34/55/89 px) | APROBADO (21 dic 2026) |
+| P3 | Iconografía por identidad (trazo, rejilla, color) | APROBADO (21 dic 2026) |
+| P4 | Estilo fotográfico por identidad | APROBADO (21 dic 2026) |
+| P5 | Tono de comunicación por identidad | APROBADO (21 dic 2026) |
+| P6 | Radios de esquina: Clan 2 px, Di.Os 3 px, Tech 8 px, Brasa 12 px | APROBADO (21 dic 2026) |
+| P7 | Fondos de superficie derivados (`#100C07` cálido, `#0A0E18` frío) y negro rico para impresión | APROBADO (21 dic 2026) |
 
 ## Logo oficial del Halo Clan (aprobado el 21 dic 2026)
 El logo real del Halo Clan es dorado (corona, laureles, monograma HC, lema "PRINCIPIOS · EQUIPO · LEGADO"). Choca con D2 (oro exclusivo de Di.Os) y con D1 (Clan = rojo).

@@ -1,5 +1,5 @@
-# Marca paraguas — Esteban Pineda (borrador Fase 2)
-Estado: D1–D7 APROBADOS · lo marcado (P#) PROPUESTO.
+# Marca paraguas — Esteban Pineda (Fase 2, aprobada)
+Estado: D1–D7 y P1–P10 APROBADOS (21 dic 2026). Fase 2 oficial, salvo archivos de logo pendientes (A2).
 
 ## 1. ADN y posicionamiento
 - **Qué es:** mentor de hombres, speaker y creador del Sistema Operativo Nivel Di.Os; operador en negociaciones con brokers.
@@ -22,6 +22,7 @@ Estado: D1–D7 APROBADOS · lo marcado (P#) PROPUESTO.
 - **Variantes:** horizontal (anillo + wordmark), apilada, y anillo solo (favicon/avatar).
 - **Zona de respeto:** 1 diámetro de anillo en todos los lados. **Tamaño mínimo:** 96 px de ancho en pantalla, 25 mm en impresión.
 - **Fondos:** sobre negro (versión principal) o marfil (versión invertida: wordmark `#060504`, anillo en su señal).
+- **Halo Clan:** su logo es el escudo oficial (ver `02-marca/halo-clan/`); el wordmark ESTEBAN PINEDA no sustituye al escudo.
 - **Pendiente (A2):** vectorizar y guardar en `06-activos/logos/` como SVG; no hay archivo maestro hoy.
 
 ## 4. Tipografía y jerarquía (P2)

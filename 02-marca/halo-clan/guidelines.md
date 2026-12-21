@@ -1,4 +1,4 @@
-# CLAN — Halo Clan (borrador Fase 2)
+# CLAN — Halo Clan (Fase 2, aprobada)
 D1, D3, D6, D7 y P8–P10 APROBADOS (logo dorado, anillo rojo y lema).
 
 ## Posicionamiento (D3, confirmado por Esteban)

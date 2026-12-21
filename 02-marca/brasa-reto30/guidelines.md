@@ -1,4 +1,4 @@
-# BRASA — Reto 30 días / Fuego en los Ojos (borrador Fase 2)
+# BRASA — Reto 30 días / Fuego en los Ojos (Fase 2, aprobada)
 D1, D6, D7 APROBADOS.
 
 - **Posicionamiento:** disciplina diaria. Treinta casillas que se encienden como brasas.

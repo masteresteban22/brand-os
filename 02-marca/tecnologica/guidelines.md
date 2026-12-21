@@ -1,4 +1,4 @@
-# TECH — Tecnológica (borrador Fase 2)
+# TECH — Tecnológica (Fase 2, aprobada)
 D1, D4, D6, D7 APROBADOS.
 
 - **Posicionamiento:** precisión operativa para brokers, negociación, estructuras y datos. Si se puede medir, se muestra.

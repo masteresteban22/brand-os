@@ -1,4 +1,4 @@
-# DIOS — Sistema Operativo Nivel Di.Os (borrador Fase 2)
+# DIOS — Sistema Operativo Nivel Di.Os (Fase 2, aprobada)
 D1, D2, D5, D6, D7 APROBADOS.
 
 - **Posicionamiento:** el sistema operativo del hombre que se diseña a sí mismo en 4 niveles: Alimentación → Avatar → Propósito → Fortuna.
