@@ -3,4 +3,5 @@
 - Pendientes: `web/`, `landing/`, `dashboards/`, `comercial/`, `redes/`.
 Cada formato hereda tokens e identidad y solo define tamaños, márgenes, grillas, jerarquías y reglas propias del medio.
 
-- En propuesta: `presentaciones/` (P23–P28, pendiente de aprobación).
+- `presentaciones/` — APROBADO P23–P28: especificación, plantilla, muestras y control de calidad.
+

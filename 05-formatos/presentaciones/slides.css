@@ -1,4 +1,4 @@
-/* Formato Presentación — Fase 4 (PROPUESTO P23–P28). Requiere fuentes.css, tokens.css y components.css.
+/* Formato Presentación — Fase 4 (APROBADO P23–P28). Requiere fuentes.css, tokens.css y components.css.
    Lienzo 16:9 de 1920×1080 px. Márgenes 89 px. Texto Fibonacci: 21 · 34 · 55 · 89 · 144 · 233. Los componentes aprobados se escalan ×2 con zoom. */
 @page{size:1920px 1080px;margin:0}
 html,body{margin:0;padding:0}

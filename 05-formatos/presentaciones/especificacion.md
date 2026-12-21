@@ -1,5 +1,5 @@
-# Formato Presentación — especificación (PROPUESTO P23–P28)
-Estado: **propuesto**, pendiente de aprobación. Requiere `03-tokens/tokens.css`, `04-componentes/components.css` y `06-activos/fuentes/`.
+# Formato Presentación — especificación (APROBADO P23–P28)
+Estado: **aprobado el 21 dic 2026**. Requiere `03-tokens/tokens.css`, `04-componentes/components.css` y `06-activos/fuentes/`.
 Archivos: `slides.css`, `generar_muestras.py` (genera los 4 mazos), `render.js` (HTML → PDF), `check.js` (control de calidad), `muestras/`.
 
 ## P23 · Lienzo y rejilla

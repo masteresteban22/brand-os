@@ -8,3 +8,4 @@
 - 2026-12-21 — Fase 4 · PDF propuesta (P17–P22): `pdf.css`, plantilla, 5 muestras, fuentes autoalojadas y escudo provisional con transparencia.
 - 2026-12-21 — Aprobadas P17–P22. Formato PDF oficial.
 - 2026-12-21 — Fase 4 · Presentaciones propuesta (P23–P28): `slides.css`, generador, `check.js`, 4 mazos de muestra de 9 diapositivas. Pendiente de aprobación.
+- 2026-12-21 — Aprobadas P23–P28. Formato Presentación oficial.
