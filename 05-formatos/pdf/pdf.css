@@ -1,4 +1,4 @@
-/* Formato PDF — Fase 4 (PROPUESTO P17–P22). Requiere fuentes.css, tokens.css y components.css.
+/* Formato PDF — Fase 4 (APROBADO P17–P22). Requiere fuentes.css, tokens.css y components.css.
    A4 vertical. Márgenes en mm Fibonacci: 21 laterales, 34 arriba y abajo; cabecera a 13 mm, pie a 13 mm. */
 @page{size:A4;margin:0}
 html,body{margin:0;padding:0}

@@ -1,4 +1,4 @@
-# Formato PDF — especificación (Fase 4 · PROPUESTO P17–P22)
+# Formato PDF — especificación (Fase 4 · APROBADO P17–P22)
 Archivos: `pdf.css` (estilos), `generar_muestras.py` (plantilla y muestras), `render.js` (HTML → PDF), `check.js` (control de calidad), `muestras/` (4 identidades + Tech en modo claro).
 Regenerar: `python3 generar_muestras.py && node render.js && node check.js` (requiere Node con Playwright/Chromium).
 

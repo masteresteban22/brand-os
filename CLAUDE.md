@@ -35,7 +35,6 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 - Respuestas al usuario: **puntos específicos y estructurados**.
 
 ## 4. Estado por fase
-- Fase 4 · PDF: `05-formatos/pdf/` (PROPUESTO P17–P22): no usar como oficial hasta aprobación.
-- Aprobado hasta ahora: D0–D7 y P1–P16 (Fases 2 y 3 oficiales; componentes en `04-componentes/`). Pendientes: logos en vector (A2) y Fase 4 formatos.
-- Fase 1 Auditoría: completa. Fase 2 Brand guidelines: **aprobada**. Fase 3: **aprobada**. Fase 4: pendiente. Fase 6: checklist activo.
+- Aprobado hasta ahora: D0–D7 y P1–P22 (Fases 2 y 3 oficiales y formato PDF; componentes en `04-componentes/`, PDF en `05-formatos/pdf/`). Pendientes: logos en vector (A2) y Fase 4: web, landing, presentaciones, dashboards, comercial y redes.
+- Fase 1 Auditoría: completa. Fase 2 Brand guidelines: **aprobada**. Fase 3: **aprobada**. Fase 4: PDF aprobado; resto de formatos pendiente. Fase 6: checklist activo.
 - Cada decisión aprobada se registra en `00-gobierno/decisiones.md` y en `changelog.md`.
