@@ -51,6 +51,12 @@ El logo real del Halo Clan es dorado (corona, laureles, monograma HC, lema "PRIN
 | P20 | Cabecera y pie corridos, numeración `02 / 04` | APROBADO (21 dic 2026) |
 | P21 | Modos oscuro (pantalla) y claro (impresión) con tokens de texto y semánticos oscurecidos | APROBADO (21 dic 2026) |
 | P22 | Control de calidad del PDF (contenido ≤ 263 mm, contraste, fuentes incrustadas) | APROBADO (21 dic 2026) |
+| P23 | Presentaciones: lienzo 16:9 de 1920×1080 px, márgenes de 89 px, rejilla de 12 columnas | PROPUESTO |
+| P24 | Presentaciones: tipografía Fibonacci (21/34/55/89/144/377 px), mínimo 21 px | PROPUESTO |
+| P25 | Presentaciones: nueve tipos de diapositiva y portada por identidad | PROPUESTO |
+| P26 | Presentaciones: una idea por diapositiva, ≤ 45 palabras, ≤ 5 ítems, cifras de ejemplo rotuladas | PROPUESTO |
+| P27 | Presentaciones: sin movimiento en PDF; fundido de 233 ms solo en versión editable o web | PROPUESTO |
+| P28 | Presentaciones: pie con anillo y numeración `03 / 09`; escudo del Clan solo en portada y cierre | PROPUESTO |
 
 ## Abiertas
 | ID | Pregunta | Estado |
