@@ -13,7 +13,7 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 ## 2. Códigos de estilo (el usuario dice p. ej. "hazlo en CLAN + DIOS")
 | Código | Identidad | Señal | Titulares | Negro base |
 |---|---|---|---|---|
-| `CLAN` | Halo Clan (mafia italiana, hermandad de poder) | Rojo `#E3120B` | Cinzel | cálido `#060504` |
+| `CLAN` | Halo Clan (hermandad de poder, mafia italiana: calle y clase) | Rojo `#E3120B` | Cinzel | cálido `#060504` |
 | `TECH` | Tecnológica (brokers, negociación, datos) | Azul `#1F5BFF` | Inter | frío `#05070C` |
 | `DIOS` | Di.Os (Sistema Operativo nivel Dios) | Oro `#D4AF60` (degradado) | Cinzel | cálido `#060504` |
 | `BRASA` | Reto 30 días / Fuego en los Ojos | Naranja `#FF5A1F` | Oswald | cálido `#060504` |
@@ -23,6 +23,7 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 
 ## 3. Reglas de oro
 - **Oro solo en `DIOS`**, siempre como degradado metálico (`#F8E7B4 → #D4AF60 → #9A7433`), nunca amarillo plano. En `CLAN`/`TECH` el oro se omite o es un hilo mínimo.
+- **Logo del Halo Clan:** escudo dorado oficial (`06-activos/logos/halo-clan/`): nunca recolorear, deformar ni redibujar. Anillo rojo = sello de interfaz. Roles pendientes de aprobar (P8–P10).
 - **Colores de señal** (rojo, azul, naranja) son para relleno/acento. Texto pequeño sobre negro usa los tintes: rojo `#FF6B5E`, azul `#7F9CFF`.
 - **Texto sobre naranja `#FF5A1F`: oscuro (`#060504`)**. Blanco sobre ese naranja no cumple contraste.
 - **Espaciado Fibonacci**: 8, 13, 21, 34, 55, 89 px. Rejilla/proporciones 1 : 1.618 en `DIOS`.
