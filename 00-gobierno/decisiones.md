@@ -32,15 +32,15 @@ El logo real del Halo Clan es dorado (corona, laureles, monograma HC, lema "PRIN
 | P9 | **Roles del escudo y del anillo rojo:** escudo dorado = emblema formal (portadas, certificados, PDFs, cierres); anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores). Clan sigue con rojo como señal y negro/marfil como base | APROBADO (21 dic 2026) |
 | P10 | Lema oficial "PRINCIPIOS · EQUIPO · LEGADO" como los tres pilares del Clan en todo su copy | APROBADO (21 dic 2026) |
 
-## Propuestas de la Fase 3 (componentes, 21 dic 2026)
+## Fase 3 — componentes (aprobada el 21 dic 2026)
 | ID | Propuesta | Estado |
 |---|---|---|
-| P11 | Fundamentos: bordes 1/2 px, sombra única, movimiento Fibonacci en ms (89/144/233/377), márgenes de página, colores semánticos | PROPUESTO |
-| P12 | Botones: primario, secundario y de texto, con estados | PROPUESTO |
-| P13 | Tarjetas y KPI, con decoración propia por identidad | PROPUESTO |
-| P14 | Tablas | PROPUESTO |
-| P15 | Gráficos (una señal por gráfico, referencia gris) | PROPUESTO |
-| P16 | Formularios, pestañas, insignias, progreso y divisor | PROPUESTO |
+| P11 | Fundamentos: bordes 1/2 px, sombra única, movimiento Fibonacci en ms (89/144/233/377), márgenes de página, colores semánticos | APROBADO (21 dic 2026) |
+| P12 | Botones: primario, secundario y de texto, con estados | APROBADO (21 dic 2026) |
+| P13 | Tarjetas y KPI, con decoración propia por identidad | APROBADO (21 dic 2026) |
+| P14 | Tablas | APROBADO (21 dic 2026) |
+| P15 | Gráficos (una señal por gráfico, referencia gris) | APROBADO (21 dic 2026) |
+| P16 | Formularios, pestañas, insignias, progreso y divisor | APROBADO (21 dic 2026) |
 
 ## Abiertas
 | ID | Pregunta | Estado |

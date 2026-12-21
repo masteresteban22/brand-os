@@ -1,4 +1,4 @@
-# Especificación de componentes (Fase 3 — PROPUESTO)
+# Especificación de componentes (Fase 3 — APROBADO P11–P16)
 Clases con prefijo `bo-`. Todo sale de `03-tokens/`. Sin valores sueltos: si falta un token, se propone, no se improvisa.
 
 ## P11 Fundamentos
@@ -32,7 +32,7 @@ Clases con prefijo `bo-`. Todo sale de `03-tokens/`. Sin valores sueltos: si fal
 - Pestañas: línea de 2 px en la activa. Insignias: punto + texto. Progreso: 8 px, entra en 377 ms. Divisor: sello de cada identidad al centro (anillo Clan, cuadro Tech, rombo Di.Os, punto Brasa).
 - En Di.Os la insignia de señal es marfil con punto de oro para no confundirse con «Atención».
 
-## Riesgos conocidos (a decidir)
+## Riesgos conocidos (aceptados al aprobar)
 1. En **Clan** y **Brasa** el color crítico `#FF6B5E` y la señal (rojo/naranja) son parecidos: la diferencia la hace el texto y el punto, no el tono.
 2. El naranja de Brasa y el ámbar de «Atención» también se acercan; mismo criterio.
 3. Los datos de tablas y gráficos del muestrario son de ejemplo.

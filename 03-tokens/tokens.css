@@ -1,6 +1,6 @@
 /* Master Brand & Design OS — tokens. Fuente de verdad: core.json
    Aprobado: colores, espaciado Fibonacci, tipografía, escala, radios, superficies (D1–D7, P1–P10).
-   Propuesto (Fase 3, P11): bordes, sombras, movimiento, márgenes, colores semánticos. */
+   Aprobado (Fase 3, P11): bordes, sombras, movimiento, márgenes, colores semánticos. */
 :root{
   --black-warm:#060504; --surface-warm:#100C07;
   --black-cool:#05070C; --surface-cool:#0A0E18;

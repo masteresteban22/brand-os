@@ -1,4 +1,4 @@
-/* Componentes — Fase 3 (PROPUESTO P11–P16). Requiere 03-tokens/tokens.css.
+/* Componentes — Fase 3 (APROBADO P11–P16). Requiere 03-tokens/tokens.css.
    Uso: envolver en un contenedor con data-brand="clan|tech|dios|brasa". */
 .bo, .bo *, .bo *::before, .bo *::after{box-sizing:border-box}
 .bo{color:var(--ink);font-family:var(--font-inter)}

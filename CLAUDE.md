@@ -35,7 +35,6 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 - Respuestas al usuario: **puntos específicos y estructurados**.
 
 ## 4. Estado por fase
-- Fase 3: componentes en `04-componentes/` (PROPUESTO P11–P16): no usar como oficial hasta aprobación.
-- Aprobado hasta ahora: D0–D7 y P1–P10 (Fase 2 oficial). Pendientes: logos en vector (A2), Fase 3 componentes y Fase 4 formatos.
-- Fase 1 Auditoría: completa. Fase 2 Brand guidelines: **aprobada**. Fases 3–4: tokens base aprobados; componentes y formatos pendientes. Fase 6: checklist activo.
+- Aprobado hasta ahora: D0–D7 y P1–P16 (Fases 2 y 3 oficiales; componentes en `04-componentes/`). Pendientes: logos en vector (A2) y Fase 4 formatos.
+- Fase 1 Auditoría: completa. Fase 2 Brand guidelines: **aprobada**. Fase 3: **aprobada**. Fase 4: pendiente. Fase 6: checklist activo.
 - Cada decisión aprobada se registra en `00-gobierno/decisiones.md` y en `changelog.md`.
