@@ -42,10 +42,20 @@ El logo real del Halo Clan es dorado (corona, laureles, monograma HC, lema "PRIN
 | P15 | Gráficos (una señal por gráfico, referencia gris) | APROBADO (21 dic 2026) |
 | P16 | Formularios, pestañas, insignias, progreso y divisor | APROBADO (21 dic 2026) |
 
+## Propuestas de la Fase 4 · PDF (21 dic 2026)
+| ID | Propuesta | Estado |
+|---|---|---|
+| P17 | Formato y márgenes: A4 vertical, 21 mm laterales y 34 mm arriba/abajo, cabecera y pie a 13 mm | PROPUESTO |
+| P18 | Tipografía en pt: cuerpo 10.5, etiqueta 8 (mínimo), H1 34, H2 21 | PROPUESTO |
+| P19 | Portadas por identidad, siempre oscuras (escudo del Clan, rejilla Tech, esquinas y espiral Di.Os, casillas Brasa) | PROPUESTO |
+| P20 | Cabecera y pie corridos, numeración `02 / 04` | PROPUESTO |
+| P21 | Modos oscuro (pantalla) y claro (impresión) con tokens de texto y semánticos oscurecidos | PROPUESTO |
+| P22 | Control de calidad del PDF (contenido ≤ 263 mm, contraste, fuentes incrustadas) | PROPUESTO |
+
 ## Abiertas
 | ID | Pregunta | Estado |
 |---|---|---|
 | A1 | Tono del Clan: hermandad de poder con calle y clase | CERRADO (ver D3) |
-| A2 | Logo del Halo Clan recibido como imagen de referencia (JPG 1246×1083, fondo de madera, sin transparencia). Falta versión limpia en vector/PNG transparente, el anillo rojo en vector y la página roja de Slack | PARCIAL |
+| A2 | Logo del Halo Clan recibido (versión provisional con transparencia creada el 21 dic para las portadas PDF) como imagen de referencia (JPG 1246×1083, fondo de madera, sin transparencia). Falta versión limpia en vector/PNG transparente, el anillo rojo en vector y la página roja de Slack | PARCIAL |
 | A3 | Marca personal "luxury" | APARCADA |
 | A4 | Piezas sin auditar: 4 Docs, One-Pager Dubai, Mi rutina diaria, Plan de contenido | ABIERTO |
