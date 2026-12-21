@@ -6,7 +6,7 @@ Estados: **APROBADO** (oficial) · **PROPUESTO** (esperando aprobación) · **AB
 |---|---|---|
 | D0 | Arquitectura de 3 capas (núcleo compartido + piel por identidad + adaptador por formato) y estructura de carpetas | APROBADO |
 | D1 | Una señal de color por identidad sobre negro: Clan rojo, Tech azul, Di.Os oro, Brasa naranja | APROBADO |
-| D2 | Oro exclusivo de Di.Os, siempre como degradado metálico | APROBADO |
+| D2 | Oro exclusivo de Di.Os, siempre como degradado metálico. Excepción única: el bronce del escudo oficial del Halo Clan (P8) | APROBADO |
 | D3 | Halo Clan = hermandad de poder, mafia italiana con archivo de época: percepción de calle y a la vez clase (sin armas ni dólares). Confirmado por Esteban el 21 dic 2026 | APROBADO |
 | D4 | Tecnológica = sobria, precisa, de datos; Inter + mono | APROBADO |
 | D5 | Di.Os con proporción áurea real: espaciado Fibonacci y rejilla 1:1.618 | APROBADO |
@@ -24,13 +24,13 @@ Estados: **APROBADO** (oficial) · **PROPUESTO** (esperando aprobación) · **AB
 | P6 | Radios de esquina: Clan 2 px, Di.Os 3 px, Tech 8 px, Brasa 12 px | PROPUESTO |
 | P7 | Fondos de superficie derivados (`#100C07` cálido, `#0A0E18` frío) y negro rico para impresión | PROPUESTO |
 
-## Propuestas nuevas por el logo oficial (21 dic 2026)
+## Logo oficial del Halo Clan (aprobado el 21 dic 2026)
 El logo real del Halo Clan es dorado (corona, laureles, monograma HC, lema "PRINCIPIOS · EQUIPO · LEGADO"). Choca con D2 (oro exclusivo de Di.Os) y con D1 (Clan = rojo).
 | ID | Propuesta | Estado |
 |---|---|---|
-| P8 | **Enmienda a D2:** el único oro permitido fuera de Di.Os es el bronce del escudo oficial del Halo Clan, que se usa tal cual y nunca se recolorea | PROPUESTO |
-| P9 | **Roles del escudo y del anillo rojo:** escudo dorado = emblema formal (portadas, certificados, PDFs, cierres); anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores). Clan sigue con rojo como señal y negro/marfil como base | PROPUESTO |
-| P10 | Lema oficial "PRINCIPIOS · EQUIPO · LEGADO" como los tres pilares del Clan en todo su copy | PROPUESTO |
+| P8 | **Enmienda a D2:** el único oro permitido fuera de Di.Os es el bronce del escudo oficial del Halo Clan, que se usa tal cual y nunca se recolorea | APROBADO (21 dic 2026) |
+| P9 | **Roles del escudo y del anillo rojo:** escudo dorado = emblema formal (portadas, certificados, PDFs, cierres); anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores). Clan sigue con rojo como señal y negro/marfil como base | APROBADO (21 dic 2026) |
+| P10 | Lema oficial "PRINCIPIOS · EQUIPO · LEGADO" como los tres pilares del Clan en todo su copy | APROBADO (21 dic 2026) |
 
 ## Abiertas
 | ID | Pregunta | Estado |

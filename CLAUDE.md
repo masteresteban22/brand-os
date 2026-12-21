@@ -22,8 +22,8 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 **Combinar estilos:** una identidad **dominante** (≈70 % del diseño: fondo, titulares, composición) y como máximo **una de acento** (≈20 %: detalles, íconos, cifras destacadas). Nunca tres a la vez en la misma pantalla/página, salvo `MASTER`.
 
 ## 3. Reglas de oro
-- **Oro solo en `DIOS`**, siempre como degradado metálico (`#F8E7B4 → #D4AF60 → #9A7433`), nunca amarillo plano. En `CLAN`/`TECH` el oro se omite o es un hilo mínimo.
-- **Logo del Halo Clan:** escudo dorado oficial (`06-activos/logos/halo-clan/`): nunca recolorear, deformar ni redibujar. Anillo rojo = sello de interfaz. Roles pendientes de aprobar (P8–P10).
+- **Oro solo en `DIOS`** (única excepción: el bronce del escudo oficial del Halo Clan, que se usa intacto), siempre como degradado metálico (`#F8E7B4 → #D4AF60 → #9A7433`), nunca amarillo plano. En `CLAN`/`TECH` el oro se omite o es un hilo mínimo.
+- **Logo del Halo Clan:** escudo dorado oficial (`06-activos/logos/halo-clan/`): nunca recolorear, deformar ni redibujar. Escudo = emblema formal (portadas, certificados, PDFs, cierres); anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores). Lema: PRINCIPIOS · EQUIPO · LEGADO. Aprobado (P8–P10). Pendiente: versión vectorial o PNG transparente del escudo.
 - **Colores de señal** (rojo, azul, naranja) son para relleno/acento. Texto pequeño sobre negro usa los tintes: rojo `#FF6B5E`, azul `#7F9CFF`.
 - **Texto sobre naranja `#FF5A1F`: oscuro (`#060504`)**. Blanco sobre ese naranja no cumple contraste.
 - **Espaciado Fibonacci**: 8, 13, 21, 34, 55, 89 px. Rejilla/proporciones 1 : 1.618 en `DIOS`.
@@ -35,5 +35,6 @@ Instrucciones permanentes. Léelas completas antes de diseñar CUALQUIER entrega
 - Respuestas al usuario: **puntos específicos y estructurados**.
 
 ## 4. Estado por fase
+- Aprobado hasta ahora: D0–D7 y P8–P10. Pendientes: P1–P7.
 - Fase 1 Auditoría: completa. Fase 2 Brand guidelines: **borrador, pendiente de aprobación**. Fases 3–4: tokens base aprobados; componentes y formatos pendientes. Fase 6: checklist activo.
 - Cada decisión aprobada se registra en `00-gobierno/decisiones.md` y en `changelog.md`.

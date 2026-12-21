@@ -1,17 +1,17 @@
 # CLAN — Halo Clan (borrador Fase 2)
-D1, D3, D6, D7 APROBADOS. P8–P10 (logo dorado y anillo rojo) PROPUESTOS.
+D1, D3, D6, D7 y P8–P10 APROBADOS (logo dorado, anillo rojo y lema).
 
 ## Posicionamiento (D3, confirmado por Esteban)
 - **Hermandad de poder.** Pertenencia, lealtad, palabra dada, legado.
 - **Calle y clase a la vez:** la dureza de la calle, vestida con la elegancia de la mafia italiana. Nunca caricatura.
-- **Lema oficial:** PRINCIPIOS · EQUIPO · LEGADO (P10: los tres pilares del Clan).
+- **Lema oficial:** PRINCIPIOS · EQUIPO · LEGADO (P10, aprobado: los tres pilares del Clan).
 - **Arquetipos:** Soberano (el Don) + Forajido (rompe las reglas del sistema).
 
 ## Logo oficial (referencia: `06-activos/logos/halo-clan/halo-clan-escudo-referencia.jpg`)
 - **Composición:** corona de cinco puntas con perlas, corona de laureles abierta arriba y cruzada abajo, monograma HC entrelazado, "HALO" grande en capitales romanas con tracking amplio, "CLAN" más pequeño entre dos filetes, lema debajo.
 - **Color medido (aprox., JPG):** bronce/champán `#A37039` (sombra) · `#B69165` (medio) · `#E8D0A9` (brillo) sobre negro `#030101`. Es más cálido y apagado que el oro de Di.Os `#D4AF60`.
 - **Reglas:** no recolorear a rojo, no estirar, no añadir sombras ni brillos, no quitar el lema en versión completa. Mínimo 120 px de ancho (versión completa).
-- **Escudo vs. anillo rojo (P9):** escudo dorado = emblema formal; anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores).
+- **Escudo vs. anillo rojo (P9, aprobado):** escudo dorado = emblema formal; anillo rojo = sello de interfaz y comunidad (Slack, avatares, botones, separadores).
 - **Pendiente:** el archivo es un JPG con textura de madera y sin transparencia. Para usarlo en piezas finales se necesita PNG con fondo transparente o vector (SVG/AI) del escudo, y una versión sin lema.
 
 ## Paleta
